@@ -279,22 +279,5 @@
       ]
     }
   },
-  "ext": {
-    "bundledResources": {
-      "recommended": [
-        {
-          "type": "resource",
-          "id": "io.github.o_o1112.tantanbubble"
-        },
-        {
-          "type": "resource",
-          "id": "io.github.o_o1112.trampoline"
-        },
-        {
-          "type": "resource",
-          "id": "io.github.o_o1112.bandcalc"
-        }
-      ]
-    }
-  }
+  "ext": {}
 }
